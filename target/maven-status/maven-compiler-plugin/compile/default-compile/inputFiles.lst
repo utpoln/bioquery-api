@@ -1,0 +1,13 @@
+/Users/kallolnaha/Documents/mix_projects/Job_Preparation_2026/bioquery-api/src/main/java/com/kallol/bioquery/repository/DiseaseAssociationRepository.java
+/Users/kallolnaha/Documents/mix_projects/Job_Preparation_2026/bioquery-api/src/main/java/com/kallol/bioquery/controller/ProteinController.java
+/Users/kallolnaha/Documents/mix_projects/Job_Preparation_2026/bioquery-api/src/main/java/com/kallol/bioquery/model/DiseaseAssociation.java
+/Users/kallolnaha/Documents/mix_projects/Job_Preparation_2026/bioquery-api/src/main/java/com/kallol/bioquery/repository/ProteinRepository.java
+/Users/kallolnaha/Documents/mix_projects/Job_Preparation_2026/bioquery-api/src/main/java/com/kallol/bioquery/exception/GlobalExceptionHandler.java
+/Users/kallolnaha/Documents/mix_projects/Job_Preparation_2026/bioquery-api/src/main/java/com/kallol/bioquery/model/Protein.java
+/Users/kallolnaha/Documents/mix_projects/Job_Preparation_2026/bioquery-api/src/main/java/com/kallol/bioquery/dto/ProteinDTO.java
+/Users/kallolnaha/Documents/mix_projects/Job_Preparation_2026/bioquery-api/src/main/java/com/kallol/bioquery/config/OpenApiConfig.java
+/Users/kallolnaha/Documents/mix_projects/Job_Preparation_2026/bioquery-api/src/main/java/com/kallol/bioquery/service/ProteinService.java
+/Users/kallolnaha/Documents/mix_projects/Job_Preparation_2026/bioquery-api/src/main/java/com/kallol/bioquery/dto/DiseaseAssociationDTO.java
+/Users/kallolnaha/Documents/mix_projects/Job_Preparation_2026/bioquery-api/src/main/java/com/kallol/bioquery/BioQueryApplication.java
+/Users/kallolnaha/Documents/mix_projects/Job_Preparation_2026/bioquery-api/src/main/java/com/kallol/bioquery/exception/DuplicateResourceException.java
+/Users/kallolnaha/Documents/mix_projects/Job_Preparation_2026/bioquery-api/src/main/java/com/kallol/bioquery/exception/ResourceNotFoundException.java

@@ -5,7 +5,7 @@ services:
     image: postgres:15-alpine
     environment:
       POSTGRES_DB: bioquery
-      POSTGRES_USER: bioquery
+      POSTGRES_USER: postgres
       POSTGRES_PASSWORD: bioquery
     ports:
       - "5432:5432"
